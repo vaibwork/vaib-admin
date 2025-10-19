@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VSOL Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>VSOL Admin Panel</h1>
+        <p>Manage users and devices for your VSOL application</p>
+    </header>
+    <div id="app">
+        <!-- User management section -->
+        <section id="users-section">
+            <h2>User Management</h2>
+            <button class="primary-btn" id="add-user-btn">Add User</button>
+            <table id="users-table">
+                <thead>
+                    <tr>
+                        <th>Email</th>
+                        <th>VSOL ID</th>
+                        <th>Devices</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+    </div>
+    <!-- Modal for forms and details -->
+    <div id="modal" class="modal-overlay" style="display:none;">
+        <div id="modal-content" class="modal-content"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
